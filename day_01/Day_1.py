@@ -10,12 +10,20 @@ state=input("Enter your state:")
 print("Length of your state:", len(state), "characters")
 district=input("Enter your district:")
 print("Length of your district:", len(district), "characters")
-age=int(input("Enter your age:"))
-if age == range(1,99):
-    pass
-else:
-    print("Please enter valid age")
+while True:
+    try: 
+        age=int(input("Enter your age:"))
+    except ValueError:
+        print("Age is invalid! Try a real age.")
+        continue
+    if age < 0:
+        print("Negativity is not allowed. Enter real age")
+        continue
+    break
 
+if age == 0:
+    print("Welcome to the world!")
+    
 print("Here is your detailed Introduction")
 print("-" * 25)
 print(f"Greetings {first_name} {last_name}. Your current age is {age}. You currently stay in {district}, which is located in {state}, {country}.")
@@ -23,4 +31,5 @@ res=input("Was that correct?:")
 if res=="Y" or res=="y":
     print("Lovely! Have a good day.")
 else:
-    print("Apologies! Let's try that again by pressing `cls` and re-running the program.")
+    print("Apologies! Let's try that again.")
+    
