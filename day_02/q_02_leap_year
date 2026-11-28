@@ -1,0 +1,15 @@
+while True:
+    year=input("Enter the Year ['q' to quit]: ")
+    if year.lower()=='q':
+        break
+    try:
+        real_year=int(year)
+    except ValueError:
+        print("Invalid Year! Try again.")
+        continue
+    leap=real_year%4
+    if leap==0:
+        print(f"{real_year} is a LEAP YEAR.")
+    else:
+        print(f"{real_year} is NOT a LEAP YEAR.")
+    break
