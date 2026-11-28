@@ -1,8 +1,9 @@
 words = ["python", "is", "fast", "enough"]
 if not words:
     print("No words.")
-for item in words:
-    print(f"{item} -> {len(item)}")
+else:
+    for item in words:
+        print(f"{item} -> {len(item)}")
 
 # Extension 1: Print the longest word without using 'max()'.
 longest_word=""
