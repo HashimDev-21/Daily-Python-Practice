@@ -3,12 +3,15 @@ while True:
     if year.lower()=='q':
         break
     try:
-        real_year=int(year)
+        real_year = int(year)
     except ValueError:
         print("Invalid Year! Try again.")
         continue
-    leap=real_year%4
-    if leap==0:
+    if real_year < 1:
+        print("Enter valid year.")
+        continue
+    
+    if (real_year % 4 == 0 and real_year % 100 != 0) or real_year % 400 == 0:
         print(f"{real_year} is a LEAP YEAR.")
     else:
         print(f"{real_year} is NOT a LEAP YEAR.")
