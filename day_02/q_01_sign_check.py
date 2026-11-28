@@ -1,22 +1,22 @@
 while True:
+    num=input("Enter a number (or type 'q' to quit): ")
+    if num.lower()=="q":
+        print("Session Ended!")
+        break
     try:
-        value=int(input("Enter input: "))
-    
-        if value == 0:
+        value=int(num)
+        if value>0:
+            print(f"{value} is a positive number.")
+            break
+        elif value==0:
             print(f"{value} is ZERO.")
-            continue
-        elif value > 0:
-            print(f"{value} is a POSITIVE INTEGER.")
-            continue
-        elif value < 0:
-            print(f"{value} is a NEGATIVE INTEGER.")
-            continue
+            break
         else:
-            print("Try Something!")
-            continue
-   
+            print(f"{value} is a negative number.")
+            break
     except ValueError:
         print("Invalid Input. Try Again.")
-        break
-print("End Of Program!")
-
+        continue
+if num=="":
+    print("Try Something!")
+    
