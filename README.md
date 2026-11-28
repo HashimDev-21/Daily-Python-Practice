@@ -9,7 +9,7 @@ Daily Python Programming practice following the official docs.
 | Day | Topic | Files | Status |
 |-----|-------|-------|--------|
 | 1 | input, print, f-strings, if/else | `day_01/Day_1.py` | Done |
-| 2 | if, for, range | `day_02/q_01_sign_check.py` to `q_03_multiplication_table.py` | In progress (3 of 7) |
+| 2 | if, for, range | `day_02/q_01_sign_check.py` to `q_05_sum_of_numbers.py` | In progress (5 of 7) |
 
 ## How to run
 
