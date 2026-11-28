@@ -11,6 +11,10 @@ print("Length of your state:", len(state), "characters")
 district=input("Enter your district:")
 print("Length of your district:", len(district), "characters")
 age=int(input("Enter your age:"))
+if age == range(1,99):
+    pass
+else:
+    print("Please enter valid age")
 
 print("Here is your detailed Introduction")
 print("-" * 25)
