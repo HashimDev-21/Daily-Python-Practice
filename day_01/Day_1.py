@@ -31,5 +31,6 @@ res=input("Was that correct?:")
 if res=="Y" or res=="y":
     print("Lovely! Have a good day.")
 else:
-    print("Apologies! Let's try that again.")
+    print("Apologies! Try running the program again.")
+
     
