@@ -9,7 +9,9 @@ else:
     longest_word = ""
     longest_len = 0
     for item in words:
-        if len(item) > longest_word:  # If it is a tie, the first appearing word with longest characters wins.
+        if (
+            len(item) > longest_word
+        ):  # If it is a tie, the first appearing word with longest characters wins.
             longest_word = item
             longest_len = len(item)
     print(f"Longest Word: {longest_word} ({longest_len})")
