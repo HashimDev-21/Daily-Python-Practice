@@ -1,19 +1,20 @@
 # Daily Python Practice
 
-## _Tutorial Links_: 
+Daily Python Programming practice following the official docs.
+
+## Tutorial Links: 
 
 1. https://docs.python.org/3/tutorial/
-2. https://github.com/Asabeneh/30-Days-Of-Python
 
 ## Progress
 
 | Day | Topic | Files | Status |
 |-----|-------|-------|--------|
 | 1 | input, print, f-strings, if/else | `day_01/Day_1.py` | Done |
-| 2 | if, for, range | `day_02/q_01` to `q_04` | In progress (4 of 7) |
+| 2 | if, for, range | `day_02/q_01` to `q_03` | In progress (3 of 7) |
 
 ## How to run
 
     python day_02/q_01_sign_check.py
 
-Python version: 3.x (output of `python --version`)
+Python version: 3.13.1 (output of `python --version`)
