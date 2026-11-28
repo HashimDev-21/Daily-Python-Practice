@@ -1,6 +1,6 @@
 while True:
     year = input("Enter the Year ['q' to quit]: ")
-    if year.lower() == 'q':
+    if year.lower() == "q":
         break
     try:
         real_year = int(year)
