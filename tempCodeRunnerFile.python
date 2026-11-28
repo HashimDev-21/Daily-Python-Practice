@@ -1,0 +1,9 @@
+words = ["python", "is", "fastests", "enough"]
+word1=""
+word2=""
+for item in words:
+    if len(item)>len(word1):
+        word1=item
+        word2=len(item)
+#    print(f"{item} -> {len(item)}")
+print(f"{word1} ({word2})")
