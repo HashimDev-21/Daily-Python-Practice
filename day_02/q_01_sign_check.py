@@ -5,18 +5,15 @@ while True:
         break
     try:
         value=int(num)
-        if value>0:
-            print(f"{value} is a positive number.")
-            break
-        elif value==0:
-            print(f"{value} is ZERO.")
-            break
-        else:
-            print(f"{value} is a negative number.")
-            break
     except ValueError:
         print("Invalid Input. Try Again.")
         continue
-if num=="":
-    print("Try Something!")
+    
+    if value>0:
+        print(f"{value} is a positive number.")
+    elif value==0:
+        print(f"{value} is ZERO.")
+    else:
+        print(f"{value} is a negative number.")
+    break
     
