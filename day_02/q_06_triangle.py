@@ -10,9 +10,10 @@ while True:
         continue
     if n < 1:
         print(f"{n} is not a valid input. Try again!")
+        continue
     for i in range(1, n + 1):
         for j in range(1, i + 1):
             print("*", end="")
         print()
     break
-# To be completed later with proper understanding.
+# Extensions to be completed later with proper understanding.
