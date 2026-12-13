@@ -10,29 +10,37 @@
 # 8. [8, 15, 22]              - First multiple of 7: none found
 # 9. [1, 2, 3, 4, 5, 6, 7, 8] - First multiple of 7: 7
 # +---------------------------------------------------------------------+
-
-numbers = [12, 5, 9, 21, 14, 30]
-for number in numbers:
-    rem = number % 7
-    if rem == 0:
-        print(f"First multiple of 7: {number}")
+while True:
+    raw = input("Enter the numbers [Press q to quit]: ")
+    if raw.strip().lower() == "q":
+        print("Goodbye!")
         break
-else:
-    print("First multiple of 7: none found")
-
+    numbers = []
+    for digits in raw.split():
+        try:
+            numbers.append(int(digits))
+        except ValueError:
+            print("Invalid input! Try again.")
+            break
+    else:
+        for i in numbers:
+            rem = i % 7
+            if rem == 0:
+                print(f"First multiple of 7: {i}")
+                break
+            else:
+                print("First multiple of 7: none found")
+        break
 # +---------------------------------------------------------------------+
 # Question 1: When does a 'for' loop's `else` run, and when is it skipped?
-# -> While the `for` loop remains 'True' or is in range, the `for` loop runs.
-#    If the loop contains `break` or any condition within the loop becomes
-#    'False', the `else` outside the loop runs. It is skipped when the loop
-#    was executed successfully. The `else` part is then skipped.
+# -> A for loop's else only runs when the loop finished and there is no
+#    `break` statement. If there is a `break`, the else part is skipped.
 
 # Question 2: What would go wrong if the `break` were missing? Which numbers
 #             would still print, and would the `else` behave correctly?
 # -> If `break` would have been missing, in that case the loop would run till
 #    the end of the list. The numbers '21', '14', and `none found` would
-#    print because they are multiples of 7 and are 'True' here. No, the `else`
-#    would also be printed.
+#    print. No, the `else` would also be printed.
 
 # Question 3: Does `0` count as multiple of 7? Say what your code runs for
 #             `[0, 5]` and why.
@@ -44,4 +52,4 @@ else:
 # Question 4: (Extension 1) What does an empty input line mean, and why did you
 #             choose that?
 # -> An empty input line suggests that there is nothing of value and is treated as
-#    a mis-type or invalid input.
+#    an empty list and the user will be prompted to enter valid value.
