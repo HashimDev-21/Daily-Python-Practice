@@ -28,8 +28,8 @@ while True:
             if rem == 0:
                 print(f"First multiple of 7: {i}")
                 break
-            else:
-                print("First multiple of 7: none found")
+        else:
+            print("First multiple of 7: none found")
         break
 # +---------------------------------------------------------------------+
 # Question 1: When does a 'for' loop's `else` run, and when is it skipped?
@@ -51,5 +51,5 @@ while True:
 
 # Question 4: (Extension 1) What does an empty input line mean, and why did you
 #             choose that?
-# -> An empty input line suggests that there is nothing of value and is treated as
-#    an empty list and the user will be prompted to enter valid value.
+# -> An empty input means that it was an empty list. Therefore, the output will
+#    simply be `none found`.
